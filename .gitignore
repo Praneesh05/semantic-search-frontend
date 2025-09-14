@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Node modules
+node_modules/
+
+# Environment files
+.env
+
+# Python files (backend)
+*.py
+__pycache__/
+*.pyc
+
